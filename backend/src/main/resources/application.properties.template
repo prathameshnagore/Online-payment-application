@@ -1,0 +1,22 @@
+# Database Configuration
+spring.datasource.url=jdbc:postgresql://localhost:5432/walletdb
+spring.datasource.username=postgres
+spring.datasource.password=YOUR_PASSWORD_HERE
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+
+# JWT Configuration
+jwt.secret=404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970
+jwt.expiration=86400000
+
+# Razorpay Configuration (Optional - for payment gateway integration)
+razorpay.key.id=rzp_test_YOUR_KEY_ID
+razorpay.key.secret=YOUR_KEY_SECRET
+
+# Server Configuration
+server.port=8080
+
+# Logging
+logging.level.org.springframework.security=DEBUG
+logging.level.com.wallet.payment=DEBUG
